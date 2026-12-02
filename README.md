@@ -105,6 +105,35 @@ The product turns that ambiguity into a visible operating process while keeping 
 
 <table>
 <tr>
+<td width="58%" valign="top">
+
+### HappyRobot Hackathon · Voice AI for insurance
+
+**Hackathon project · Team 1, Monterrey (Nov 2026)**
+
+Two production-deployed voice agents built on HappyRobot for a cargo-insurance use case (GNP Seguros): **Sofía**, an inbound sales agent that discovers the carrier's operation, turns risk into money, quotes live, negotiates, and closes or schedules; and an **outbound agent** that pitches the opportunity to the insurer's CEO with a live quote demo.
+
+**My contribution:** designed and built the inbound agent and its tools (live quote engine, underwriting file, email summary, scheduling with a future-date guard), wrote prompt tests, worked on my own branches, and shipped through an 8/8 test gate after iterating on real calls.
+
+`HappyRobot` · `Voice AI agents` · `Python` · `Prompt testing` · `MCP`
+
+[Explore the project and how it was built →](https://github.com/h8hyf2rw9y-afk/HappyRobot-Hackathon-GNP)
+
+</td>
+<td width="42%" valign="top">
+
+### What it demonstrates
+
+Turning a sales playbook (emotional selling, objection handling, negotiation) into an agent that behaves well under real conversations—and putting the critical rules in code, not only in the prompt.
+
+Real-call iterations fixed hang-ups on "I don't know", phantom appointments, and unanchored price negotiation.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="50%" valign="top">
 
 ### Engineering Portfolio
